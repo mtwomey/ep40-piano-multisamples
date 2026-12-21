@@ -11,8 +11,8 @@ Two free, full-keyboard **stereo piano multisamples** for the Teenage Engineerin
 
 | | |
 |---|---|
-| 🎹 **Grand piano**, boogie-woogie demo | [**▶ Play**](https://cdn.jsdelivr.net/gh/mtwomey/ep40-piano-multisamples@main/demos/grand%20piano%20demo.mp3) |
-| 🎹 **Upright piano**, ragtime-style demo | [**▶ Play**](https://cdn.jsdelivr.net/gh/mtwomey/ep40-piano-multisamples@main/demos/upright%20piano%20demo.mp3) |
+| 🎹 **Grand piano**, boogie-woogie demo | [**▶ Play**](https://cdn.jsdelivr.net/gh/mtwomey/ep40-piano-multisamples@50018d68c2cd/demos/grand%20piano%20demo.mp3) |
+| 🎹 **Upright piano**, ragtime-style demo | [**▶ Play**](https://cdn.jsdelivr.net/gh/mtwomey/ep40-piano-multisamples@50018d68c2cd/demos/upright%20piano%20demo.mp3) |
 
 **About the demos:** `demos/grand piano demo.mp3` (boogie-woogie) and `demos/upright piano demo.mp3` (ragtime-style stride). Both are original pieces written for this pack.
 - Both were played on an EP-40 Riddim over MIDI and recorded straight from its USB audio output. No processing apart from trimming and normalising.
