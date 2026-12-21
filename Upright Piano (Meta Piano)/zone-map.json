@@ -1,0 +1,123 @@
+{
+ "samplerate": 26250,
+ "channels": 2,
+ "format": "s16",
+ "zones": [
+  {
+   "zone": 1,
+   "root_midi": 29,
+   "root": "F1",
+   "low_key": 0,
+   "high_key": 33,
+   "low": "C-1",
+   "high": "A1",
+   "start_frame": 0,
+   "end_frame": 117153,
+   "file": "zones/01_root-F1_keys-C-1-to-A1.wav"
+  },
+  {
+   "zone": 2,
+   "root_midi": 37,
+   "root": "C#2",
+   "low_key": 34,
+   "high_key": 40,
+   "low": "A#1",
+   "high": "E2",
+   "start_frame": 117153,
+   "end_frame": 234306,
+   "file": "zones/02_root-Cs2_keys-As1-to-E2.wav"
+  },
+  {
+   "zone": 3,
+   "root_midi": 45,
+   "root": "A2",
+   "low_key": 41,
+   "high_key": 48,
+   "low": "F2",
+   "high": "C3",
+   "start_frame": 234306,
+   "end_frame": 351459,
+   "file": "zones/03_root-A2_keys-F2-to-C3.wav"
+  },
+  {
+   "zone": 4,
+   "root_midi": 53,
+   "root": "F3",
+   "low_key": 49,
+   "high_key": 56,
+   "low": "C#3",
+   "high": "G#3",
+   "start_frame": 351459,
+   "end_frame": 468612,
+   "file": "zones/04_root-F3_keys-Cs3-to-Gs3.wav"
+  },
+  {
+   "zone": 5,
+   "root_midi": 60,
+   "root": "C4",
+   "low_key": 57,
+   "high_key": 64,
+   "low": "A3",
+   "high": "E4",
+   "start_frame": 468612,
+   "end_frame": 585765,
+   "file": "zones/05_root-C4_keys-A3-to-E4.wav"
+  },
+  {
+   "zone": 6,
+   "root_midi": 68,
+   "root": "G#4",
+   "low_key": 65,
+   "high_key": 72,
+   "low": "F4",
+   "high": "C5",
+   "start_frame": 585765,
+   "end_frame": 702918,
+   "file": "zones/06_root-Gs4_keys-F4-to-C5.wav"
+  },
+  {
+   "zone": 7,
+   "root_midi": 78,
+   "root": "F#5",
+   "low_key": 73,
+   "high_key": 84,
+   "low": "C#5",
+   "high": "C6",
+   "start_frame": 702918,
+   "end_frame": 820071,
+   "file": "zones/07_root-Fs5_keys-Cs5-to-C6.wav"
+  },
+  {
+   "zone": 8,
+   "root_midi": 90,
+   "root": "F#6",
+   "low_key": 85,
+   "high_key": 127,
+   "low": "C#6",
+   "high": "G9",
+   "start_frame": 820071,
+   "end_frame": 935584,
+   "file": "zones/08_root-Fs6_keys-Cs6-to-G9.wav"
+  }
+ ],
+ "eq_tilt_db_per_octave": [
+  -3.0,
+  -1.5,
+  -0.25,
+  0.25,
+  0.25,
+  1.0,
+  1.5,
+  3.0
+ ],
+ "decay_ramp_db_per_s": [
+  0.74,
+  1.67,
+  2.05,
+  4.04,
+  -2.03,
+  1.24,
+  -2.83,
+  -5.35
+ ]
+}
