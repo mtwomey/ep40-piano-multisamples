@@ -15,7 +15,7 @@ Two free, full-keyboard **stereo piano multisamples** for the Teenage Engineerin
 | 🎹 **Upright piano**, ragtime-style demo | [**▶ Play**](https://cdn.jsdelivr.net/gh/mtwomey/ep40-piano-multisamples@main/demos/upright%20piano%20demo.mp3) |
 
 **About the demos:** `demos/grand piano demo.mp3` (boogie-woogie) and `demos/upright piano demo.mp3` (ragtime-style stride). Both are original pieces written for this pack.
-- Both are rendered straight from the pack's own sample data, the same way the EP-40 plays it: each note picks its zone and is pitch-shifted from that zone's root.
+- Both were played on an EP-40 Riddim over MIDI and recorded straight from its USB audio output. No processing apart from trimming and normalising.
 
 ## How to load
 1. Connect the EP-40 over USB-C and open TE's **EP Sample Tool**: https://teenage.engineering/apps/ep-sample-tool
