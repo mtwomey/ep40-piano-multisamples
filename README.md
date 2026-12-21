@@ -11,11 +11,14 @@ Two free, full-keyboard **stereo piano multisamples** for the Teenage Engineerin
 
 | | |
 |---|---|
-| 🎹 **Grand piano**, boogie-woogie demo | [**▶ Play**](https://cdn.jsdelivr.net/gh/mtwomey/ep40-piano-multisamples@50018d68c2cd/demos/grand%20piano%20demo.mp3) |
-| 🎹 **Upright piano**, ragtime-style demo | [**▶ Play**](https://cdn.jsdelivr.net/gh/mtwomey/ep40-piano-multisamples@50018d68c2cd/demos/upright%20piano%20demo.mp3) |
+| 🎹 **Grand piano**: Mozart, *Rondo alla Turca* (excerpt) | [**▶ Play**](https://cdn.jsdelivr.net/gh/mtwomey/ep40-piano-multisamples@50018d68c2cd/demos/grand%20piano%20demo.mp3) |
+| 🎹 **Upright piano**: Scott Joplin, *Maple Leaf Rag* (excerpt) | [**▶ Play**](https://cdn.jsdelivr.net/gh/mtwomey/ep40-piano-multisamples@50018d68c2cd/demos/upright%20piano%20demo.mp3) |
 
-**About the demos:** `demos/grand piano demo.mp3` (boogie-woogie) and `demos/upright piano demo.mp3` (ragtime-style stride). Both are original pieces written for this pack.
-- Both were played on an EP-40 Riddim over MIDI and recorded straight from its USB audio output. No processing apart from trimming and normalising.
+**About the demos:** `demos/grand piano demo.mp3` and `demos/upright piano demo.mp3`.
+- **Grand:** W. A. Mozart, *Rondo alla Turca* (Piano Sonata K. 331, 3rd movement), opening section.
+- **Upright:** Scott Joplin, *Maple Leaf Rag* (1899), first strain.
+- **How they were made:** played on an EP-40 Riddim over MIDI and recorded straight from its USB audio output. No processing apart from trimming and normalising.
+- **Sources:** both pieces and the note data used are public domain. The scores come from the [Mutopia Project](https://www.mutopiaproject.org/) and are released there as Public Domain. The upright excerpt ends on an added final A-flat chord.
 
 ## How to load
 1. Connect the EP-40 over USB-C and open TE's **EP Sample Tool**: https://teenage.engineering/apps/ep-sample-tool
