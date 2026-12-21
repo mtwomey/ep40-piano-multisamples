@@ -7,9 +7,9 @@ Two free, full-keyboard **stereo piano multisamples** for the Teenage Engineerin
 | Grand piano (Steinway Model D) | `Grand Piano (bitKlavier Steinway D)/grand piano.wav` | bitKlavier Grand Piano Sample Library, binaural mics | CC BY 4.0 |
 | Upright piano | `Upright Piano (Meta Piano)/upright piano.wav` | Meta Piano (Meta Open Sound) | CC0 |
 
-## ▶ [Listen to the demos in your browser](https://mtwomey.github.io/ep40-piano-multisamples/)
+## ▶ [Listen to the demos in your browser](https://raw.githack.com/mtwomey/ep40-piano-multisamples/main/index.html)
 
-One click, plays right on the page (phone or desktop). Or open them directly: [grand demo](https://mtwomey.github.io/ep40-piano-multisamples/demos/grand%20piano%20demo.mp3) · [upright demo](https://mtwomey.github.io/ep40-piano-multisamples/demos/upright%20piano%20demo.mp3)
+One click, plays right on the page (phone or desktop). Or play either one straight in your browser: [grand demo](https://cdn.jsdelivr.net/gh/mtwomey/ep40-piano-multisamples@main/demos/grand%20piano%20demo.mp3) · [upright demo](https://cdn.jsdelivr.net/gh/mtwomey/ep40-piano-multisamples@main/demos/upright%20piano%20demo.mp3)
 
 **About the demos:** `demos/grand piano demo.mp3` (boogie-woogie) and `demos/upright piano demo.mp3` (ragtime-style stride). Both are original pieces written for this pack.
 - **Grand demo:** played on an EP-40 over MIDI and recorded from its USB audio.
