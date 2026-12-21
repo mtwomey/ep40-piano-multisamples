@@ -11,8 +11,8 @@ Two free, full-keyboard **stereo piano multisamples** for the Teenage Engineerin
 
 | | |
 |---|---|
-| 🎹 **Grand piano**: Mozart, *Rondo alla Turca* (excerpt) | [**▶ Play**](https://cdn.jsdelivr.net/gh/mtwomey/ep40-piano-multisamples@50018d68c2cd/demos/grand%20piano%20demo.mp3) |
-| 🎹 **Upright piano**: Scott Joplin, *Maple Leaf Rag* (excerpt) | [**▶ Play**](https://cdn.jsdelivr.net/gh/mtwomey/ep40-piano-multisamples@50018d68c2cd/demos/upright%20piano%20demo.mp3) |
+| 🎹 **Grand piano**: Mozart, *Rondo alla Turca* (excerpt) | [**▶ Play**](https://cdn.jsdelivr.net/gh/mtwomey/ep40-piano-multisamples@d346e8a425b0/demos/grand%20piano%20demo.mp3) |
+| 🎹 **Upright piano**: Scott Joplin, *Maple Leaf Rag* (excerpt) | [**▶ Play**](https://cdn.jsdelivr.net/gh/mtwomey/ep40-piano-multisamples@d346e8a425b0/demos/upright%20piano%20demo.mp3) |
 
 **About the demos:** `demos/grand piano demo.mp3` and `demos/upright piano demo.mp3`.
 - **Grand:** W. A. Mozart, *Rondo alla Turca* (Piano Sonata K. 331, 3rd movement), opening section.
